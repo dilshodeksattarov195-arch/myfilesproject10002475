@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "ordercerify",
+        "uuid": 22171050,
+        "checksum": "v8s5i"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
